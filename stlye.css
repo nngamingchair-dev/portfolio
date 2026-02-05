@@ -1,0 +1,57 @@
+/* リセットCSS */
+* {
+  padding: 0;
+  margin: 0;
+}
+
+main .items {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+main .item {
+  width: 300px;
+  height: auto;
+}
+
+main .item img {
+  width: 100%;
+}
+
+.item01 {
+  background-color: red;
+}
+
+.item02 {
+  background-color: blue;
+}
+
+.item03 {
+  background-color: green;
+}
+
+aside .items {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+aside .item {
+  width: 600px;
+  height: auto;
+}
+
+aside .item img {
+  width: 100%;
+}
